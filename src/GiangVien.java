@@ -22,6 +22,6 @@ public class GiangVien extends NhanVien {
     }
 
     public String giangDay(){
-        return getHocVi() + " " + getHoTen() + " giang " + getSoGioGiang() + " gio/nam.";
+        return getHocVi() + " " + getHoTen() + " giang day " + getSoGioGiang() + " gio/nam.";
     }
 }

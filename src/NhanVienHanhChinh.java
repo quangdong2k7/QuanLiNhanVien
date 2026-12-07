@@ -19,6 +19,6 @@ public class NhanVienHanhChinh extends NhanVien {
         }
     }
     public String xuLyHoSo() {
-        return getHoTen() + " xu ly ho so tai" + getPhongBan();
+        return getHoTen() + " xu ly ho so tai " + getPhongBan();
     }
 }
